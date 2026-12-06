@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price
+PROD-001,Product 1,Books,176.15
+PROD-002,Product 2,Electronics,219.26
+PROD-003,Product 3,Home,97.42
+PROD-004,Product 4,Home,-25.0
+PROD-005,Product 5,Home,221.93
+PROD-006,Product 6,Electronics,113.71
+PROD-007,Product 7,Fitness,306.37
+PROD-008,Product 8,Electronics,205.16
+PROD-009,Product 9,Fitness,377.22
+PROD-010,Product 10,Fitness,319.62
+PROD-011,Product 11,Books,150.88
+PROD-012,Product 12,Fitness,377.03
+PROD-013,Product 13,Home,365.07
+PROD-014,Product 14,Books,183.55
+PROD-015,Product 15,Home,140.42

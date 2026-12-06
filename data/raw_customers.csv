@@ -1,0 +1,54 @@
+customer_id,full_name,email,country_code,signup_date
+CUST-0001,Customer 1,user1@example.com,MX,2025-01-10
+CUST-0002,Customer 2,user2@example.com,  US ,2025-01-14
+CUST-0003,Customer 3,user3@example.com,mx,2025-01-18
+CUST-0004,Customer 4,user4@example.com,CA,2025-01-22
+CUST-0005,Customer 5,user5@example.com,CA,2025-01-26
+CUST-0006,  Customer 6  ,user6@example.com,,2025-01-30
+CUST-0007,Customer 7,,MX,2025-02-03
+CUST-0008,Customer 8,user8@example.com,  US ,2025-02-07
+CUST-0009,Customer 9,user9@example.com,US,2025-02-11
+CUST-0010,Customer 10,user10@example.com,MX,2025-02-15
+CUST-0011,Customer 11,user11@example.com,mx,2025-02-19
+CUST-0012,Customer 12,user12@example.com,,2025-02-23
+CUST-0013,Customer 13,user13@example.com,  US ,15/03/2025
+CUST-0014,Customer 14,,  US ,2025-03-03
+CUST-0015,Customer 15,user15@example.com,  US ,2025-03-07
+CUST-0016,Customer 16,user16@example.com,  US ,2025-03-11
+CUST-0017,Customer 17,user17@example.com,mx,2025-03-15
+CUST-0018,Customer 18,user18@example.com,MX,2025-03-19
+CUST-0019,Customer 19,user19@example.com,,2025-03-23
+CUST-0020,Customer 20,user20@example.com,CA,2025-03-27
+CUST-0021,Customer 21,,mx,2025-03-31
+CUST-0022,Customer 22,user22@example.com,CA,2025-04-04
+CUST-0023,Customer 23,user23@example.com,US,2025-04-08
+CUST-0024,Customer 24,user24@example.com,,2025-04-12
+CUST-0025,Customer 25,user25@example.com,  US ,2025-04-16
+CUST-0026,Customer 26,user26@example.com,mx,2025-04-20
+CUST-0027,Customer 27,user27@example.com,CA,2025-04-24
+CUST-0028,Customer 28,,  US ,2025-04-28
+CUST-0029,Customer 29,user29@example.com,mx,2025-05-02
+CUST-0030,Customer 30,user30@example.com,CA,2025-05-06
+CUST-0031,Customer 31,user31@example.com,CA,2025-05-10
+CUST-0032,Customer 32,user32@example.com,US,2025-05-14
+CUST-0033,Customer 33,user33@example.com,MX,2025-05-18
+CUST-0034,Customer 34,user34@example.com,mx,2025-05-22
+CUST-0035,Customer 35,,,2025-05-26
+CUST-0036,Customer 36,user36@example.com,MX,2025-05-30
+CUST-0037,Customer 37,user37@example.com,,2025-06-03
+CUST-0038,Customer 38,user38@example.com,  US ,2025-06-07
+CUST-0039,Customer 39,user39@example.com,US,2025-06-11
+CUST-0040,Customer 40,user40@example.com,mx,2025-06-15
+CUST-0041,Customer 41,user41@example.com,MX,2025-06-19
+CUST-0042,Customer 42,,  US ,2025-06-23
+CUST-0043,Customer 43,user43@example.com,  US ,2025-06-27
+CUST-0044,Customer 44,user44@example.com,CA,2025-07-01
+CUST-0045,Customer 45,user45@example.com,MX,2025-07-05
+CUST-0046,Customer 46,user46@example.com,,2025-07-09
+CUST-0047,Customer 47,user47@example.com,CA,2025-07-13
+CUST-0048,Customer 48,user48@example.com,,2025-07-17
+CUST-0049,Customer 49,,  US ,2025-07-21
+CUST-0050,Customer 50,user50@example.com,  US ,2025-07-25
+CUST-0003,Customer 3,user3@example.com,mx,2025-01-18
+CUST-0011,Customer 11,user11@example.com,mx,2025-02-19
+CUST-0026,Customer 26,user26@example.com,mx,2025-04-20
