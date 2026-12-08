@@ -1,26 +1,29 @@
 # E-Commerce ETL Warehouse
 
-Pipeline ETL en Python conectado a **Neon (PostgreSQL)** para limpiar datos crudos de e-commerce y cargarlos en un esquema en estrella (`dw_ecommerce`) con control de idempotencia y registro de auditoría.
+Idempotent Python ETL pipeline connected to **Neon (PostgreSQL)** that cleans raw e-commerce CSV data and loads it into a star schema (`dw_ecommerce`) with data validation and audit logging.
 
-## Arquitectura y modelo de datos
+## Architecture and Data Model
 
-- **Extracción y limpieza (`src/etl_pipeline.py`):** lee `data/raw_customers.csv`, `data/raw_products.csv` y `data/raw_orders.csv`, aplica reglas de validación y separa registros válidos de rechazados.
-- **Esquema en estrella (`sql/01_schema_dw.sql`):**
-  - `dw_ecommerce.dim_customers`: dimensión de clientes.
-  - `dw_ecommerce.dim_products`: dimensión de productos.
-  - `dw_ecommerce.fact_orders`: tabla de hechos de órdenes válidas.
-- **Auditoría (`dw_ecommerce.etl_audit_log`):** registra cada ejecución (`raw_rows_read`, `valid_rows_loaded`, `rejected_rows`, `status`, `notes` y marcas de tiempo).
+- **Extraction and cleaning (`src/etl_pipeline.py`):** reads `data/raw_customers.csv`, `data/raw_products.csv`, and `data/raw_orders.csv`, enforces validation rules, and separates valid records from rejected ones.
+- **Star schema (`sql/01_schema_dw.sql`):**
+  - `dw_ecommerce.dim_customers`: customer dimension.
+  - `dw_ecommerce.dim_products`: product dimension.
+  - `dw_ecommerce.fact_orders`: fact table for validated orders.
+- **Audit logging (`dw_ecommerce.etl_audit_log`):** tracks every run (`raw_rows_read`, `valid_rows_loaded`, `rejected_rows`, `status`, `notes`, and timestamps).
 
-## Idempotencia
+## Idempotency
 
-Las cargas sobre dimensiones y hechos utilizan `ON CONFLICT ... DO UPDATE`, permitiendo reejecutar el pipeline sin duplicar registros.
+Loads into dimension and fact tables use `ON CONFLICT ... DO UPDATE`, allowing repeated pipeline runs without duplicating records.
 
-## Uso rápido
+## Quick Start
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env # agrega tu DATABASE_URL real de Neon
+cp .env.example .env # add your real Neon DATABASE_URL
 python3 src/etl_pipeline.py
+
+
+
 
