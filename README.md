@@ -10,6 +10,7 @@ Idempotent Python ETL pipeline connected to **Neon (PostgreSQL)** that cleans ra
   - `dw_ecommerce.dim_products`: product dimension.
   - `dw_ecommerce.fact_orders`: fact table for validated orders.
 - **Audit logging (`dw_ecommerce.etl_audit_log`):** tracks every run (`raw_rows_read`, `valid_rows_loaded`, `rejected_rows`, `status`, `notes`, and timestamps).
+- **Analytical queries (`sql/02_analytics_queries.sql`):** business intelligence queries for category revenue, top customers, monthly trends, and ETL rejection rates.
 
 ## Idempotency
 
@@ -23,7 +24,4 @@ source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env # add your real Neon DATABASE_URL
 python3 src/etl_pipeline.py
-
-
-
-
+```
